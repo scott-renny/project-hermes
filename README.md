@@ -652,6 +652,6 @@ The desktop and taskbar configuration was validated through a complete reboot.
 
 [System lifecycle and module dependency diagrams](docs/reference/system-architecture.md) summarize the documented implementation and recovery boundaries.
 
-## Endpoint implementation
+## Related independent project
 
-[DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) is a candidate implementation environment for existing Hermes capabilities; integration and endpoint acceptance remain pending.
+[DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) documents Windows endpoint engineering independently. No Hermes integration or re-provisioning is planned.
