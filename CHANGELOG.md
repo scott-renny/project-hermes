@@ -7,7 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ## 2026-12-18 — Retirement and ownership transition
 
 - Project Hermes retired as an independent project. [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/hermes-transition.md) owns future Windows lifecycle engineering.
-- The [exact initial import](https://github.com/scott-renny/darkstar-lt-01/commit/42e8b5d6ad06e86237f4d96049a8d76455a7008d) preserves 212 tracked source files and the MIT license. Fresh isolated Windows regression acceptance remains pending; historical test results are not a new acceptance result.
+- The [exact initial import](https://github.com/scott-renny/darkstar-lt-01/commit/42e8b5d6ad06e86237f4d96049a8d76455a7008d) preserves 212 tracked source files and the MIT license. Fresh isolated Windows regression [run 50336524218](https://github.com/scott-renny/darkstar-lt-01/actions/runs/50336524218) succeeded against [tested commit `5014b4e`](https://github.com/scott-renny/darkstar-lt-01/commit/5014b4eaee40bff5a562884337d853fbab854561): Pester 6.3.0, 382 passed, zero failures or skips; 77 PowerShell files and 15 manifests validated. Historical 381-pass validation is separate evidence, and no live endpoint, control or recovery acceptance was performed.
 - Original source, releases and history remain preserved. No live workstation changes.
 
 ## [Unreleased at retirement — historical evidence]
