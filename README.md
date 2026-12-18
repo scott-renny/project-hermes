@@ -1,3 +1,5 @@
+> **Retired effective December 18, 2026.** Future Windows workstation engineering belongs to [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/hermes-transition.md). Source migration and regression acceptance remain pending. Historical releases and validation are preserved; no workstation reconfiguration is implied.
+
 <div align="center">
 
 # Project Hermes
@@ -43,8 +45,8 @@ Restore when required
 | Area | Status |
 |---|---|
 | Stable release | v1.0.1 — Public Release Sanitization |
-| Next milestone | Post-v1 maintenance and documented integrations |
-| Release state | Stable and maintained |
+| Next milestone | Retired; successor transition |
+| Release state | Historical stable release; retired |
 | Primary platform | Windows 11 Home |
 | Primary shell | PowerShell 7+ |
 | License | MIT |
@@ -211,7 +213,7 @@ Invoke-Pester `
     -Output Detailed
 ```
 
-Project Hermes v1.0.1 is stable and maintained. Review module documentation and use `-WhatIf` for supported state-changing commands before applying them.
+Project Hermes v1.0.1 is a historical stable release. Review module documentation and use `-WhatIf` for supported state-changing commands before applying them.
 
 ---
 
@@ -654,4 +656,4 @@ The desktop and taskbar configuration was validated through a complete reboot.
 
 ## Related independent project
 
-[DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) documents Windows endpoint engineering independently. No Hermes integration or re-provisioning is planned.
+[DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) documents Windows endpoint engineering independently. LT-01 owns future workstation engineering; no re-provisioning is planned.
