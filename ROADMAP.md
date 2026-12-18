@@ -1,3 +1,5 @@
+> **Retired effective December 18, 2026.** Future Windows workstation engineering belongs to [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/hermes-transition.md). Source migration and regression acceptance remain pending. Historical releases and validation are preserved; no workstation reconfiguration is implied.
+
 # Project Hermes Roadmap
 
 ## Document Control
