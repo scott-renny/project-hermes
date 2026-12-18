@@ -4,7 +4,13 @@ All notable changes to Project Hermes are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Project Hermes uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html) where applicable.
 
-## [Unreleased]
+## 2026-12-18 — Retirement and ownership transition
+
+- Project Hermes retired as an independent project. [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/hermes-transition.md) owns future Windows lifecycle engineering.
+- The [exact initial import](https://github.com/scott-renny/darkstar-lt-01/commit/42e8b5d6ad06e86237f4d96049a8d76455a7008d) preserves 212 tracked source files and the MIT license. Fresh isolated Windows regression acceptance remains pending; historical test results are not a new acceptance result.
+- Original source, releases and history remain preserved. No live workstation changes.
+
+## [Unreleased at retirement — historical evidence]
 
 ### Added
 

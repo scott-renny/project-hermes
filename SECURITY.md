@@ -1,5 +1,7 @@
 # Security Policy
 
+> **Historical record — Hermes retired December 18, 2026.** This document is preserved for engineering provenance; future Windows workstation lifecycle changes belong to [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/hermes-transition.md). No ongoing independent-project support or new Hermes release is promised. Continue to report sensitive findings privately; the successor's owning repository handles fixes to accepted current tooling.
+
 **Document Control**
 
 | Field | Value |
@@ -7,7 +9,7 @@
 | Document | Security Policy |
 | Project | Project Hermes |
 | Version | 1.1.0 |
-| Status | Active |
+| Status | Retired project; private disclosure guidance retained |
 | Last Updated | August 9, 2026 |
 
 ---
@@ -49,7 +51,7 @@ Project Hermes follows these principles:
 | Version | Supported |
 |---|:---:|
 | 0.x.x | ❌ |
-| 1.x.x | ✅ |
+| 1.x.x | ❌ (historical stable releases; retired) |
 
 ---
 
@@ -61,8 +63,8 @@ If a security issue is discovered:
 2. Do not include credentials, exploit details, or private infrastructure data in a public issue.
 3. If private reporting is unavailable, open a minimal public issue requesting a private contact channel without disclosing sensitive details.
 4. Assess impact and affected files privately.
-5. Implement and validate a fix.
-6. Record the resolution in the Build Journal and document release-impacting fixes in the Changelog.
+5. If applicable to active successor tooling, coordinate implementation and validation in DARKSTAR-LT-01.
+6. Record the resolution in the owning repository without exposing sensitive data.
 
 ---
 

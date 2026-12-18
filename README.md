@@ -1,4 +1,4 @@
-> **Retired effective December 18, 2026.** Future Windows workstation engineering belongs to [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/hermes-transition.md). Source migration and regression acceptance remain pending. Historical releases and validation are preserved; no workstation reconfiguration is implied.
+> **Retired effective December 18, 2026.** Future Windows workstation engineering belongs to [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/hermes-transition.md). The exact [initial import commit](https://github.com/scott-renny/darkstar-lt-01/commit/42e8b5d6ad06e86237f4d96049a8d76455a7008d) preserves the verified 212-file pinned source snapshot and MIT license; fresh isolated Windows regression acceptance remains pending. Historical v1.0.1 validation is not a fresh acceptance result. This repository retains its original history; no live workstation reconfiguration is implied.
 
 <div align="center">
 
@@ -45,7 +45,7 @@ Restore when required
 | Area | Status |
 |---|---|
 | Stable release | v1.0.1 — Public Release Sanitization |
-| Next milestone | Retired; successor transition |
+| Next milestone | LT-01 isolated Windows regression acceptance (pending) |
 | Release state | Historical stable release; retired |
 | Primary platform | Windows 11 Home |
 | Primary shell | PowerShell 7+ |
